@@ -16,7 +16,7 @@ def _engine(cast_path):
 
 
 def _line(monitor, y):
-    return monitor.board.blitter.current_buffer.get_line_text(y).rstrip()
+    return monitor.port.page.get_line_text(y).rstrip()
 
 
 async def test_seek_forward_replays_frames(simple_cast):
